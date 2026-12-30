@@ -59,6 +59,8 @@ This repository holds pictures, video and documentation. The project and its sou
 
 - Character and animations: [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) (MIT), with changes
 - Map data: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL)
+- Building outlines: [Google Open Buildings](https://sites.research.google/gr/open-buildings/) (CC BY 4.0)
+- Ground heights: [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) (SRTM and other sources)
 - Ground, wall and roof textures outdoors: [Poly Haven](https://polyhaven.com) (CC0)
 
 The game, pictures and video are © the author. All rights reserved, apart from the third-party work above.
