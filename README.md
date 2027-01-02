@@ -4,9 +4,10 @@ A third-person game about ordinary life in Accra, made in Unity. You play Kay, a
 
 **Work in progress.** The name is provisional too.
 
-[![Kay at his desk at dusk](media/room-dusk.jpg)](media/trapeezium.mp4)
 
-**[Watch the video](media/trapeezium.mp4)** (53 seconds, with the room's own sound). Everything in it was recorded in the game engine.
+
+https://github.com/user-attachments/assets/790dbf0d-890b-475a-a85f-9754d054118c
+
 
 ## What you can do so far
 
